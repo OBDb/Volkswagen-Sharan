@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221156|din=03
+test_cases:
+- expected_values:
+    SHARAN_PQ35_DIST_LAST_REGEN: 1455.939
+  response: '7E80762115600163743'

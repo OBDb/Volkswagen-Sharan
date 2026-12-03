@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221007
+test_cases:
+- expected_values:
+    SHARAN_CAM_POS_START_PHASE: 120.69769
+  response: '7E8056210071575'
+- expected_values:
+    SHARAN_CAM_POS_START_PHASE: 120.80755
+  response: 7E805621007157A
+- expected_values:
+    SHARAN_CAM_POS_START_PHASE: 120.8515
+  response: 7E805621007157C
+- expected_values:
+    SHARAN_CAM_POS_START_PHASE: 121.04926
+  response: '7E8056210071585'
+- expected_values:
+    SHARAN_CAM_POS_START_PHASE: 121.11518
+  response: '7E8056210071588'
+- expected_values:
+    SHARAN_CAM_POS_START_PHASE: 121.40082
+  response: '7E8056210071595'
+- expected_values:
+    SHARAN_CAM_POS_START_PHASE: 121.62056
+  response: 7E805621007159F
+- expected_values:
+    SHARAN_CAM_POS_START_PHASE: 122.03804
+  response: 7E80562100715B2

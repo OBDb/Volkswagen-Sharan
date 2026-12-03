@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2210FB
+test_cases:
+- expected_values:
+    SHARAN_PQ35_EXH_GAS_T_1: 137.2
+  response: 7E8056210FB1007
+- expected_values:
+    SHARAN_PQ35_EXH_GAS_T_1: 159.1
+  response: 7E8056210FB10E2
+- expected_values:
+    SHARAN_PQ35_EXH_GAS_T_1: 205.6
+  response: 7E8056210FB12B3
+- expected_values:
+    SHARAN_PQ35_EXH_GAS_T_1: 291.5
+  response: 7E8056210FB160E
+- expected_values:
+    SHARAN_PQ35_EXH_GAS_T_1: 329.7
+  response: 7E8056210FB178C
+- expected_values:
+    SHARAN_PQ35_EXH_GAS_T_1: 399.2
+  response: 7E8056210FB1A43
+- expected_values:
+    SHARAN_PQ35_EXH_GAS_T_1: 410.2
+  response: 7E8056210FB1AB1
+- expected_values:
+    SHARAN_PQ35_EXH_GAS_T_1: 411
+  response: 7E8056210FB1AB9
+- expected_values:
+    SHARAN_PQ35_EXH_GAS_T_1: 424.5
+  response: 7E8056210FB1B40
+- expected_values:
+    SHARAN_PQ35_EXH_GAS_T_1: 525.5
+  response: 7E8056210FB1F32

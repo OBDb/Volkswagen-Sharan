@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22111A
+test_cases:
+- expected_values:
+    SHARAN_PQ35_FUEL_FLOW: 0
+  response: 7E80562111A0000
+- expected_values:
+    SHARAN_PQ35_FUEL_FLOW: 1.19
+  response: 7E80562111A0077
+- expected_values:
+    SHARAN_PQ35_FUEL_FLOW: 2.35
+  response: 7E80562111A00EB
+- expected_values:
+    SHARAN_PQ35_FUEL_FLOW: 3.76
+  response: 7E80562111A0178
+- expected_values:
+    SHARAN_PQ35_FUEL_FLOW: 4.51
+  response: 7E80562111A01C3
+- expected_values:
+    SHARAN_PQ35_FUEL_FLOW: 5.51
+  response: 7E80562111A0227
+- expected_values:
+    SHARAN_PQ35_FUEL_FLOW: 6.28
+  response: 7E80562111A0274
+- expected_values:
+    SHARAN_PQ35_FUEL_FLOW: 6.49
+  response: 7E80562111A0289
+- expected_values:
+    SHARAN_PQ35_FUEL_FLOW: 6.63
+  response: 7E80562111A0297

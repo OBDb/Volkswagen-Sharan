@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2214CE
+test_cases:
+- expected_values:
+    SHARAN_PQ35_POST_INJ_3_ACTIVATION_DURATION: 0
+  response: 7E8056214CE0000
+- expected_values:
+    SHARAN_PQ35_POST_INJ_3_ACTIVATION_DURATION: 0.2328
+  response: 7E8056214CE0246
+- expected_values:
+    SHARAN_PQ35_POST_INJ_3_ACTIVATION_DURATION: 0.2708
+  response: 7E8056214CE02A5

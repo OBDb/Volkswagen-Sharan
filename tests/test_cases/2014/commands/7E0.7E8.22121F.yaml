@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22121F
+test_cases:
+- expected_values:
+    SHARAN_HIGH_FUEL_P_CONTROL_DEVIATION: 1000
+  response: 7E80562121F000A
+- expected_values:
+    SHARAN_HIGH_FUEL_P_CONTROL_DEVIATION: 1300
+  response: 7E80562121F000D
+- expected_values:
+    SHARAN_HIGH_FUEL_P_CONTROL_DEVIATION: 2300
+  response: 7E80562121F0017
+- expected_values:
+    SHARAN_HIGH_FUEL_P_CONTROL_DEVIATION: 2500
+  response: 7E80562121F0019
+- expected_values:
+    SHARAN_HIGH_FUEL_P_CONTROL_DEVIATION: -4000
+  response: 7E80562121FFFD8
+- expected_values:
+    SHARAN_HIGH_FUEL_P_CONTROL_DEVIATION: -3300
+  response: 7E80562121FFFDF
+- expected_values:
+    SHARAN_HIGH_FUEL_P_CONTROL_DEVIATION: -3100
+  response: 7E80562121FFFE1
+- expected_values:
+    SHARAN_HIGH_FUEL_P_CONTROL_DEVIATION: -700
+  response: 7E80562121FFFF9
+- expected_values:
+    SHARAN_HIGH_FUEL_P_CONTROL_DEVIATION: -500
+  response: 7E80562121FFFFB

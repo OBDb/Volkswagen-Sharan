@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22F41F
+test_cases:
+- expected_values:
+    SHARAN_RUNTM: 1101
+  response: 7E80562F41F044D
+- expected_values:
+    SHARAN_RUNTM: 1298
+  response: 7E80562F41F0512
+- expected_values:
+    SHARAN_RUNTM: 1508
+  response: 7E80562F41F05E4
+- expected_values:
+    SHARAN_RUNTM: 1710
+  response: 7E80562F41F06AE
+- expected_values:
+    SHARAN_RUNTM: 1895
+  response: 7E80562F41F0767
+- expected_values:
+    SHARAN_RUNTM: 2310
+  response: 7E80562F41F0906
+- expected_values:
+    SHARAN_RUNTM: 2507
+  response: 7E80562F41F09CB
+- expected_values:
+    SHARAN_RUNTM: 2978
+  response: 7E80562F41F0BA2
+- expected_values:
+    SHARAN_RUNTM: 3184
+  response: 7E80562F41F0C70
+- expected_values:
+    SHARAN_RUNTM: 3399
+  response: 7E80562F41F0D47

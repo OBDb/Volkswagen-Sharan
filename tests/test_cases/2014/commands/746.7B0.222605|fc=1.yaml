@@ -1,0 +1,26 @@
+command_id: 746.7B0.222605|fc=1
+test_cases:
+- expected_values:
+    SHARAN_CLIMATE_REFRIG_P: 11
+  response: 7B00462260537
+- expected_values:
+    SHARAN_CLIMATE_REFRIG_P: 11.6
+  response: 7B0046226053A
+- expected_values:
+    SHARAN_CLIMATE_REFRIG_P: 11.8
+  response: 7B0046226053B
+- expected_values:
+    SHARAN_CLIMATE_REFRIG_P: 12
+  response: 7B0046226053C
+- expected_values:
+    SHARAN_CLIMATE_REFRIG_P: 12.2
+  response: 7B0046226053D
+- expected_values:
+    SHARAN_CLIMATE_REFRIG_P: 12.4
+  response: 7B0046226053E
+- expected_values:
+    SHARAN_CLIMATE_REFRIG_P: 13.2
+  response: 7B00462260542
+- expected_values:
+    SHARAN_CLIMATE_REFRIG_P: 51
+  response: 7B004622605FF

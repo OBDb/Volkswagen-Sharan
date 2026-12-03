@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22115E|din=03
+test_cases:
+- expected_values:
+    SHARAN_TIME_SINCE_REGEN_V2: 2112.91667
+  response: 7E80762115E0001EF37

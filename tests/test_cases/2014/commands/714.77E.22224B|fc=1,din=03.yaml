@@ -1,0 +1,5 @@
+command_id: 714.77E.22224B|fc=1,din=03
+test_cases:
+- expected_values:
+    SHARAN_OIL_WEAR: 89
+  response: 77E0562224B0059

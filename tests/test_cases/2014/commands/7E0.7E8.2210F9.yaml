@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2210F9
+test_cases:
+- expected_values:
+    SHARAN_PQ35_DPF_OUT_T: 262
+  response: 7E8056210F914E7
+- expected_values:
+    SHARAN_PQ35_DPF_OUT_T: 266.2
+  response: 7E8056210F91511
+- expected_values:
+    SHARAN_PQ35_DPF_OUT_T: 276.9
+  response: 7E8056210F9157C
+- expected_values:
+    SHARAN_PQ35_DPF_OUT_T: 279
+  response: 7E8056210F91591
+- expected_values:
+    SHARAN_PQ35_DPF_OUT_T: 283.8
+  response: 7E8056210F915C1
+- expected_values:
+    SHARAN_PQ35_DPF_OUT_T: 284.9
+  response: 7E8056210F915CC
+- expected_values:
+    SHARAN_PQ35_DPF_OUT_T: 295
+  response: 7E8056210F91631
+- expected_values:
+    SHARAN_PQ35_DPF_OUT_T: 297.2
+  response: 7E8056210F91647
+- expected_values:
+    SHARAN_PQ35_DPF_OUT_T: 318.1
+  response: 7E8056210F91718
+- expected_values:
+    SHARAN_PQ35_DPF_OUT_T: 319.4
+  response: 7E8056210F91725

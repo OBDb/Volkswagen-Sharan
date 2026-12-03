@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22114E|din=03
+test_cases:
+- expected_values:
+    SHARAN_PQ35_SOOT_MASS_MEAS: 24.06
+  response: 7E80562114E0966

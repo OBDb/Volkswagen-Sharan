@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2215B8|din=03
+test_cases:
+- expected_values:
+    SHARAN_OIL_LEVEL_LAST: 5
+  response: 7E8056215B80005
+- expected_values:
+    SHARAN_OIL_LEVEL_LAST: 6
+  response: 7E8056215B80006
+- expected_values:
+    SHARAN_OIL_LEVEL_LAST: 7
+  response: 7E8056215B80007

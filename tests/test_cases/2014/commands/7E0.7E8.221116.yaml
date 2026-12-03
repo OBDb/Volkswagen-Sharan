@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221116
+test_cases:
+- expected_values:
+    SHARAN_PQ35_COOL_FAN_1_DUTY: 10
+  response: 7E80562111603E8
+- expected_values:
+    SHARAN_PQ35_COOL_FAN_1_DUTY: 18.29
+  response: '7E8056211160725'
+- expected_values:
+    SHARAN_PQ35_COOL_FAN_1_DUTY: 41.28
+  response: '7E8056211161020'
+- expected_values:
+    SHARAN_PQ35_COOL_FAN_1_DUTY: 41.46
+  response: '7E8056211161032'
+- expected_values:
+    SHARAN_PQ35_COOL_FAN_1_DUTY: 43.02
+  response: 7E80562111610CE
+- expected_values:
+    SHARAN_PQ35_COOL_FAN_1_DUTY: 43.18
+  response: 7E80562111610DE
+- expected_values:
+    SHARAN_PQ35_COOL_FAN_1_DUTY: 44.9
+  response: 7E805621116118A
+- expected_values:
+    SHARAN_PQ35_COOL_FAN_1_DUTY: 46.64
+  response: '7E8056211161238'
+- expected_values:
+    SHARAN_PQ35_COOL_FAN_1_DUTY: 48.73
+  response: '7E8056211161309'
+- expected_values:
+    SHARAN_PQ35_COOL_FAN_1_DUTY: 51.5
+  response: 7E805621116141E

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211F4
+test_cases:
+- expected_values:
+    SHARAN_PQ35_POST_INJ_1_START: 0
+  response: 7E8056211F40000
+- expected_values:
+    SHARAN_PQ35_POST_INJ_1_START: -16.6
+  response: 7E8056211F4FCC2
+- expected_values:
+    SHARAN_PQ35_POST_INJ_1_START: -8.8
+  response: 7E8056211F4FE48
+- expected_values:
+    SHARAN_PQ35_POST_INJ_1_START: -6.38
+  response: 7E8056211F4FEC1

@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22121E
+test_cases:
+- expected_values:
+    SHARAN_SPEC_VALUE_RAIL_P: 518400
+  response: 7E80562121E1440
+- expected_values:
+    SHARAN_SPEC_VALUE_RAIL_P: 541700
+  response: 7E80562121E1529
+- expected_values:
+    SHARAN_SPEC_VALUE_RAIL_P: 690900
+  response: 7E80562121E1AFD
+- expected_values:
+    SHARAN_SPEC_VALUE_RAIL_P: 902200
+  response: 7E80562121E233E
+- expected_values:
+    SHARAN_SPEC_VALUE_RAIL_P: 1651100
+  response: 7E80562121E407F
+- expected_values:
+    SHARAN_SPEC_VALUE_RAIL_P: 1670900
+  response: 7E80562121E4145
+- expected_values:
+    SHARAN_SPEC_VALUE_RAIL_P: 1686600
+  response: 7E80562121E41E2
+- expected_values:
+    SHARAN_SPEC_VALUE_RAIL_P: 1719500
+  response: 7E80562121E432B
+- expected_values:
+    SHARAN_SPEC_VALUE_RAIL_P: 1802600
+  response: 7E80562121E466A
+- expected_values:
+    SHARAN_SPEC_VALUE_RAIL_P: 1935300
+  response: 7E80562121E4B99

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221147
+test_cases:
+- expected_values:
+    SHARAN_MISFIRES_1000REV_C1: 4997
+  response: '7E8056211471385'
+- expected_values:
+    SHARAN_MISFIRES_1000REV_C1: 4998
+  response: '7E8056211471386'
+- expected_values:
+    SHARAN_MISFIRES_1000REV_C1: 4999
+  response: '7E8056211471387'
+- expected_values:
+    SHARAN_MISFIRES_1000REV_C1: 5000
+  response: '7E8056211471388'
+- expected_values:
+    SHARAN_MISFIRES_1000REV_C1: 5001
+  response: '7E8056211471389'
+- expected_values:
+    SHARAN_MISFIRES_1000REV_C1: 5002
+  response: 7E805621147138A
+- expected_values:
+    SHARAN_MISFIRES_1000REV_C1: 5003
+  response: 7E805621147138B
+- expected_values:
+    SHARAN_MISFIRES_1000REV_C1: 5006
+  response: 7E805621147138E
+- expected_values:
+    SHARAN_MISFIRES_1000REV_C1: 5007
+  response: 7E805621147138F

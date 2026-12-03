@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221069
+test_cases:
+- expected_values:
+    SHARAN_PQ35_ENG_START_QTY: 11.35
+  response: 7E805621069046F

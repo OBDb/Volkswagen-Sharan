@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2212CB|din=03
+test_cases:
+- expected_values:
+    SHARAN_PQ35_SRV_LIM: 0
+  response: 7E8056212CB0000

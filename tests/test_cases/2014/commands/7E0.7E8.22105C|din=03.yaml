@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22105C|din=03
+test_cases:
+- expected_values:
+    SHARAN_PQ35_GEN_LOAD: 19.35
+  response: 7E80562105C078F
+- expected_values:
+    SHARAN_PQ35_GEN_LOAD: 22.57
+  response: 7E80562105C08D1
+- expected_values:
+    SHARAN_PQ35_GEN_LOAD: 25.79
+  response: 7E80562105C0A13
+- expected_values:
+    SHARAN_PQ35_GEN_LOAD: 32.23
+  response: 7E80562105C0C97

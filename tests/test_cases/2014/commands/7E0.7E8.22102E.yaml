@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22102E
+test_cases:
+- expected_values:
+    SHARAN_PQ35_ACCEL_PED_2: 351.8
+  response: 7E80562102E06DF
+- expected_values:
+    SHARAN_PQ35_ACCEL_PED_2: 356.6
+  response: 7E80562102E06F7
+- expected_values:
+    SHARAN_PQ35_ACCEL_PED_2: 821
+  response: 7E80562102E1009
+- expected_values:
+    SHARAN_PQ35_ACCEL_PED_2: 972.4
+  response: 7E80562102E12FE
+- expected_values:
+    SHARAN_PQ35_ACCEL_PED_2: 1226.6
+  response: 7E80562102E17F5
