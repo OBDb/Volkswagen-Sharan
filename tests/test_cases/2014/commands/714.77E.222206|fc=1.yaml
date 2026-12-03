@@ -1,0 +1,11 @@
+command_id: 714.77E.222206|fc=1
+test_cases:
+- expected_values:
+    SHARAN_PQ35_FUEL_LVL: 49
+  response: '77E0462220631'
+- expected_values:
+    SHARAN_PQ35_FUEL_LVL: 58
+  response: 77E046222063A
+- expected_values:
+    SHARAN_PQ35_FUEL_LVL: 70
+  response: '77E0462220646'

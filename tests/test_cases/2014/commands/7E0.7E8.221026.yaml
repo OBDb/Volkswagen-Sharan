@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221026
+test_cases:
+- expected_values:
+    SHARAN_MQB_MAF_1_B1_RAW: 531.2
+  response: 7E80562102614C0
+- expected_values:
+    SHARAN_MQB_MAF_1_B1_RAW: 542.7
+  response: '7E8056210261533'
+- expected_values:
+    SHARAN_MQB_MAF_1_B1_RAW: 582.6
+  response: 7E80562102616C2
+- expected_values:
+    SHARAN_MQB_MAF_1_B1_RAW: 585.7
+  response: 7E80562102616E1
+- expected_values:
+    SHARAN_MQB_MAF_1_B1_RAW: 607.9
+  response: 7E80562102617BF
+- expected_values:
+    SHARAN_MQB_MAF_1_B1_RAW: 624.8
+  response: '7E8056210261868'
+- expected_values:
+    SHARAN_MQB_MAF_1_B1_RAW: 631.5
+  response: 7E80562102618AB
+- expected_values:
+    SHARAN_MQB_MAF_1_B1_RAW: 648.9
+  response: '7E8056210261959'
+- expected_values:
+    SHARAN_MQB_MAF_1_B1_RAW: 750.7
+  response: 7E8056210261D53
+- expected_values:
+    SHARAN_MQB_MAF_1_B1_RAW: 904.6
+  response: '7E8056210262356'

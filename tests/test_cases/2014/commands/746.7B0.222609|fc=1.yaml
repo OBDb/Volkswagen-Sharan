@@ -1,0 +1,20 @@
+command_id: 746.7B0.222609|fc=1
+test_cases:
+- expected_values:
+    SHARAN_AAT_746: 35.5
+  response: 7B00462260947
+- expected_values:
+    SHARAN_AAT_746: 37.5
+  response: 7B0046226094B
+- expected_values:
+    SHARAN_AAT_746: 38
+  response: 7B0046226094C
+- expected_values:
+    SHARAN_AAT_746: 38.5
+  response: 7B0046226094D
+- expected_values:
+    SHARAN_AAT_746: 39
+  response: 7B0046226094E
+- expected_values:
+    SHARAN_AAT_746: 39.5
+  response: 7B0046226094F

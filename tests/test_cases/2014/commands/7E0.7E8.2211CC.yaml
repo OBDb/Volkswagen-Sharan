@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2211CC
+test_cases:
+- expected_values:
+    SHARAN_BOOST_REGULATOR_FEEDBACK: 50.72
+  response: 7E8056211CC13D0
+- expected_values:
+    SHARAN_BOOST_REGULATOR_FEEDBACK: 52.14
+  response: 7E8056211CC145E
+- expected_values:
+    SHARAN_BOOST_REGULATOR_FEEDBACK: 52.42
+  response: 7E8056211CC147A
+- expected_values:
+    SHARAN_BOOST_REGULATOR_FEEDBACK: 54.51
+  response: 7E8056211CC154B
+- expected_values:
+    SHARAN_BOOST_REGULATOR_FEEDBACK: 56.27
+  response: 7E8056211CC15FB
+- expected_values:
+    SHARAN_BOOST_REGULATOR_FEEDBACK: 56.82
+  response: 7E8056211CC1632
+- expected_values:
+    SHARAN_BOOST_REGULATOR_FEEDBACK: 60.04
+  response: 7E8056211CC1774
+- expected_values:
+    SHARAN_BOOST_REGULATOR_FEEDBACK: 60.5
+  response: 7E8056211CC17A2
+- expected_values:
+    SHARAN_BOOST_REGULATOR_FEEDBACK: 66.69
+  response: 7E8056211CC1A0D
+- expected_values:
+    SHARAN_BOOST_REGULATOR_FEEDBACK: 74.84
+  response: 7E8056211CC1D3C

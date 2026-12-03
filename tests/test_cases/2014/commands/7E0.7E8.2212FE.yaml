@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2212FE
+test_cases:
+- expected_values:
+    SHARAN_CAM_ADPT_INT_BANK_1_PHASE_V2: -0.08789
+  response: 7E8056212FEFFFC

@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22F431
+test_cases:
+- expected_values:
+    SHARAN_CLR_DIST: 522
+  response: 7E80562F431020A
+- expected_values:
+    SHARAN_CLR_DIST: 529
+  response: 7E80562F4310211
+- expected_values:
+    SHARAN_CLR_DIST: 535
+  response: 7E80562F4310217
+- expected_values:
+    SHARAN_CLR_DIST: 542
+  response: 7E80562F431021E
+- expected_values:
+    SHARAN_CLR_DIST: 548
+  response: 7E80562F4310224
+- expected_values:
+    SHARAN_CLR_DIST: 557
+  response: 7E80562F431022D
+- expected_values:
+    SHARAN_CLR_DIST: 562
+  response: 7E80562F4310232
+- expected_values:
+    SHARAN_CLR_DIST: 570
+  response: 7E80562F431023A
+- expected_values:
+    SHARAN_CLR_DIST: 573
+  response: 7E80562F431023D
+- expected_values:
+    SHARAN_CLR_DIST: 576
+  response: 7E80562F4310240

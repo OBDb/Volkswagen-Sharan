@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22105E|din=03
+test_cases:
+- expected_values:
+    SHARAN_PQ35_BAT_V_2: 12.8
+  response: 7E80562105E0280
+- expected_values:
+    SHARAN_PQ35_BAT_V_2: 12.82
+  response: 7E80562105E0281
+- expected_values:
+    SHARAN_PQ35_BAT_V_2: 12.84
+  response: 7E80562105E0282
+- expected_values:
+    SHARAN_PQ35_BAT_V_2: 12.88
+  response: 7E80562105E0284
+- expected_values:
+    SHARAN_PQ35_BAT_V_2: 13.16
+  response: 7E80562105E0292
+- expected_values:
+    SHARAN_PQ35_BAT_V_2: 13.28
+  response: 7E80562105E0298
+- expected_values:
+    SHARAN_PQ35_BAT_V_2: 14.36
+  response: 7E80562105E02CE

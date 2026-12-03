@@ -1,0 +1,17 @@
+command_id: 746.7B0.22260D|fc=1
+test_cases:
+- expected_values:
+    SHARAN_CLIMATE_FR_R_DEFL_T: 3.33
+  response: 7B00462260D0A
+- expected_values:
+    SHARAN_CLIMATE_FR_R_DEFL_T: 5.328
+  response: 7B00462260D10
+- expected_values:
+    SHARAN_CLIMATE_FR_R_DEFL_T: 5.661
+  response: 7B00462260D11
+- expected_values:
+    SHARAN_CLIMATE_FR_R_DEFL_T: 5.994
+  response: 7B00462260D12
+- expected_values:
+    SHARAN_CLIMATE_FR_R_DEFL_T: 8.325
+  response: 7B00462260D19

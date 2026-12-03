@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221187
+test_cases:
+- expected_values:
+    SHARAN_ACCELERATION: 0
+  response: '7E8056211870000'
+- expected_values:
+    SHARAN_ACCELERATION: 0.008
+  response: '7E8056211870008'
+- expected_values:
+    SHARAN_ACCELERATION: 0.099
+  response: '7E8056211870063'
+- expected_values:
+    SHARAN_ACCELERATION: 0.147
+  response: '7E8056211870093'
+- expected_values:
+    SHARAN_ACCELERATION: 0.973
+  response: 7E80562118703CD
+- expected_values:
+    SHARAN_ACCELERATION: -2.299
+  response: 7E805621187F705
+- expected_values:
+    SHARAN_ACCELERATION: -0.9
+  response: 7E805621187FC7C
+- expected_values:
+    SHARAN_ACCELERATION: -0.023
+  response: 7E805621187FFE9
+- expected_values:
+    SHARAN_ACCELERATION: -0.011
+  response: 7E805621187FFF5
+- expected_values:
+    SHARAN_ACCELERATION: -0.01
+  response: 7E805621187FFF6

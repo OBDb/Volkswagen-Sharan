@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221024
+test_cases:
+- expected_values:
+    SHARAN_MQB_AIR_MASS_1: 88.7
+  response: '7E8056210240377'
+- expected_values:
+    SHARAN_MQB_AIR_MASS_1: 97.4
+  response: 7E80562102403CE
+- expected_values:
+    SHARAN_MQB_AIR_MASS_1: 97.9
+  response: 7E80562102403D3
+- expected_values:
+    SHARAN_MQB_AIR_MASS_1: 117.6
+  response: '7E8056210240498'
+- expected_values:
+    SHARAN_MQB_AIR_MASS_1: 166
+  response: 7E805621024067C
+- expected_values:
+    SHARAN_MQB_AIR_MASS_1: 168.2
+  response: '7E8056210240692'
+- expected_values:
+    SHARAN_MQB_AIR_MASS_1: 180.5
+  response: 7E805621024070D
+- expected_values:
+    SHARAN_MQB_AIR_MASS_1: 186.3
+  response: '7E8056210240747'
+- expected_values:
+    SHARAN_MQB_AIR_MASS_1: 188.1
+  response: '7E8056210240759'
+- expected_values:
+    SHARAN_MQB_AIR_MASS_1: 191.4
+  response: 7E805621024077A

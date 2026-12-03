@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2214F5|din=03
+test_cases:
+- expected_values:
+    SHARAN_PQ35_DIFF_P: 16
+  response: 7E8056214F50010
+- expected_values:
+    SHARAN_PQ35_DIFF_P: 32
+  response: 7E8056214F50020
+- expected_values:
+    SHARAN_PQ35_DIFF_P: 33
+  response: 7E8056214F50021
+- expected_values:
+    SHARAN_PQ35_DIFF_P: 34
+  response: 7E8056214F50022
+- expected_values:
+    SHARAN_PQ35_DIFF_P: 37
+  response: 7E8056214F50025
+- expected_values:
+    SHARAN_PQ35_DIFF_P: 38
+  response: 7E8056214F50026
+- expected_values:
+    SHARAN_PQ35_DIFF_P: 49
+  response: 7E8056214F50031
+- expected_values:
+    SHARAN_PQ35_DIFF_P: 59
+  response: 7E8056214F5003B

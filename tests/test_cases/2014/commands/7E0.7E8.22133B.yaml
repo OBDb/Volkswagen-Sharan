@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22133B
+test_cases:
+- expected_values:
+    SHARAN_PQ35_CAMS_SPD: 972.9
+  response: 7E80562133B0CAB
+- expected_values:
+    SHARAN_PQ35_CAMS_SPD: 1061.7
+  response: 7E80562133B0DD3
+- expected_values:
+    SHARAN_PQ35_CAMS_SPD: 1096.8
+  response: 7E80562133B0E48
+- expected_values:
+    SHARAN_PQ35_CAMS_SPD: 1138.8
+  response: 7E80562133B0ED4
+- expected_values:
+    SHARAN_PQ35_CAMS_SPD: 1150.2
+  response: 7E80562133B0EFA
+- expected_values:
+    SHARAN_PQ35_CAMS_SPD: 1188
+  response: 7E80562133B0F78
+- expected_values:
+    SHARAN_PQ35_CAMS_SPD: 1414.5
+  response: 7E80562133B126B
+- expected_values:
+    SHARAN_PQ35_CAMS_SPD: 1426.8
+  response: 7E80562133B1294
+- expected_values:
+    SHARAN_PQ35_CAMS_SPD: 1480.5
+  response: 7E80562133B1347
+- expected_values:
+    SHARAN_PQ35_CAMS_SPD: 1552.2
+  response: 7E80562133B1436

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2211BE
+test_cases:
+- expected_values:
+    SHARAN_PQ35_OIL_T_2: 106.3
+  response: 7E8056211BE0ED2
+- expected_values:
+    SHARAN_PQ35_OIL_T_2: 110.8
+  response: 7E8056211BE0EFF
+- expected_values:
+    SHARAN_PQ35_OIL_T_2: 112.2
+  response: 7E8056211BE0F0D
+- expected_values:
+    SHARAN_PQ35_OIL_T_2: 112.6
+  response: 7E8056211BE0F11
+- expected_values:
+    SHARAN_PQ35_OIL_T_2: 113.3
+  response: 7E8056211BE0F18
+- expected_values:
+    SHARAN_PQ35_OIL_T_2: 113.6
+  response: 7E8056211BE0F1B
+- expected_values:
+    SHARAN_PQ35_OIL_T_2: 114.7
+  response: 7E8056211BE0F26
+- expected_values:
+    SHARAN_PQ35_OIL_T_2: 118.6
+  response: 7E8056211BE0F4D
+- expected_values:
+    SHARAN_PQ35_OIL_T_2: 121
+  response: 7E8056211BE0F65

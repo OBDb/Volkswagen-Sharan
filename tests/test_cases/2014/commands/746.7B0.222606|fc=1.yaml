@@ -1,0 +1,23 @@
+command_id: 746.7B0.222606|fc=1
+test_cases:
+- expected_values:
+    SHARAN_CLIMATE_RAD_FAN_ACT_DUTY: 9.6
+  response: 7B00462260618
+- expected_values:
+    SHARAN_CLIMATE_RAD_FAN_ACT_DUTY: 43.2
+  response: 7B0046226066C
+- expected_values:
+    SHARAN_CLIMATE_RAD_FAN_ACT_DUTY: 43.6
+  response: 7B0046226066D
+- expected_values:
+    SHARAN_CLIMATE_RAD_FAN_ACT_DUTY: 44.8
+  response: 7B00462260670
+- expected_values:
+    SHARAN_CLIMATE_RAD_FAN_ACT_DUTY: 47.6
+  response: 7B00462260677
+- expected_values:
+    SHARAN_CLIMATE_RAD_FAN_ACT_DUTY: 49.2
+  response: 7B0046226067B
+- expected_values:
+    SHARAN_CLIMATE_RAD_FAN_ACT_DUTY: 53.2
+  response: 7B00462260685

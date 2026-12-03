@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221628|din=03
+test_cases:
+- expected_values:
+    SHARAN_PQ35_INTERCOOLER_AIR_OUTPUT_T: 48.7
+  response: 7E8056216280C92
+- expected_values:
+    SHARAN_PQ35_INTERCOOLER_AIR_OUTPUT_T: 49.2
+  response: 7E8056216280C97
+- expected_values:
+    SHARAN_PQ35_INTERCOOLER_AIR_OUTPUT_T: 51
+  response: 7E8056216280CA9
+- expected_values:
+    SHARAN_PQ35_INTERCOOLER_AIR_OUTPUT_T: 51.4
+  response: 7E8056216280CAD
+- expected_values:
+    SHARAN_PQ35_INTERCOOLER_AIR_OUTPUT_T: 52.1
+  response: 7E8056216280CB4
+- expected_values:
+    SHARAN_PQ35_INTERCOOLER_AIR_OUTPUT_T: 52.4
+  response: 7E8056216280CB7
+- expected_values:
+    SHARAN_PQ35_INTERCOOLER_AIR_OUTPUT_T: 52.8
+  response: 7E8056216280CBB
+- expected_values:
+    SHARAN_PQ35_INTERCOOLER_AIR_OUTPUT_T: 53.2
+  response: 7E8056216280CBF
+- expected_values:
+    SHARAN_PQ35_INTERCOOLER_AIR_OUTPUT_T: 53.3
+  response: 7E8056216280CC0
+- expected_values:
+    SHARAN_PQ35_INTERCOOLER_AIR_OUTPUT_T: 54.4
+  response: 7E8056216280CCB

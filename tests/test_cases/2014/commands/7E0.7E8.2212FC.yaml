@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2212FC
+test_cases:
+- expected_values:
+    SHARAN_PQ35_THROT_VALVE_ADAPT: 81.89
+  response: 7E8056212FC1FFD
+- expected_values:
+    SHARAN_PQ35_THROT_VALVE_ADAPT: 81.91
+  response: 7E8056212FC1FFF
+- expected_values:
+    SHARAN_PQ35_THROT_VALVE_ADAPT: 81.93
+  response: 7E8056212FC2001

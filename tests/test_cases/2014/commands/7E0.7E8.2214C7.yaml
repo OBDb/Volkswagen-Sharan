@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2214C7
+test_cases:
+- expected_values:
+    SHARAN_PQ35_PRE_INJ_1_START: 10.8
+  response: 7E8056214C7021C
+- expected_values:
+    SHARAN_PQ35_PRE_INJ_1_START: 11.68
+  response: 7E8056214C70248
+- expected_values:
+    SHARAN_PQ35_PRE_INJ_1_START: 11.78
+  response: 7E8056214C7024D
+- expected_values:
+    SHARAN_PQ35_PRE_INJ_1_START: 13.9
+  response: 7E8056214C702B7
+- expected_values:
+    SHARAN_PQ35_PRE_INJ_1_START: 14.34
+  response: 7E8056214C702CD
+- expected_values:
+    SHARAN_PQ35_PRE_INJ_1_START: 15.84
+  response: 7E8056214C70318
+- expected_values:
+    SHARAN_PQ35_PRE_INJ_1_START: 18.02
+  response: 7E8056214C70385
+- expected_values:
+    SHARAN_PQ35_PRE_INJ_1_START: 19
+  response: 7E8056214C703B6
+- expected_values:
+    SHARAN_PQ35_PRE_INJ_1_START: 19.22
+  response: 7E8056214C703C1
+- expected_values:
+    SHARAN_PQ35_PRE_INJ_1_START: 20.02
+  response: 7E8056214C703E9

@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22117E
+test_cases:
+- expected_values:
+    SHARAN_PQ35_TURB_ACT_1_B1: 51.11
+  response: 7E80562117E13F7
+- expected_values:
+    SHARAN_PQ35_TURB_ACT_1_B1: 51.99
+  response: 7E80562117E144F
+- expected_values:
+    SHARAN_PQ35_TURB_ACT_1_B1: 52.55
+  response: 7E80562117E1487
+- expected_values:
+    SHARAN_PQ35_TURB_ACT_1_B1: 53.77
+  response: 7E80562117E1501
+- expected_values:
+    SHARAN_PQ35_TURB_ACT_1_B1: 54.44
+  response: 7E80562117E1544
+- expected_values:
+    SHARAN_PQ35_TURB_ACT_1_B1: 56.8
+  response: 7E80562117E1630
+- expected_values:
+    SHARAN_PQ35_TURB_ACT_1_B1: 57.41
+  response: 7E80562117E166D
+- expected_values:
+    SHARAN_PQ35_TURB_ACT_1_B1: 60.98
+  response: 7E80562117E17D2
+- expected_values:
+    SHARAN_PQ35_TURB_ACT_1_B1: 63.34
+  response: 7E80562117E18BE
+- expected_values:
+    SHARAN_PQ35_TURB_ACT_1_B1: 75.83
+  response: 7E80562117E1D9F

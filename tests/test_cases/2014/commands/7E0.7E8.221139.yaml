@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221139
+test_cases:
+- expected_values:
+    SHARAN_MEAN_INJ_QUANTITY: 0
+  response: '7E8056211390000'
+- expected_values:
+    SHARAN_MEAN_INJ_QUANTITY: 0.01
+  response: '7E8056211390001'
+- expected_values:
+    SHARAN_MEAN_INJ_QUANTITY: 7.59
+  response: 7E80562113902F7
+- expected_values:
+    SHARAN_MEAN_INJ_QUANTITY: 16.07
+  response: '7E8056211390647'
+- expected_values:
+    SHARAN_MEAN_INJ_QUANTITY: 17.98
+  response: '7E8056211390706'
+- expected_values:
+    SHARAN_MEAN_INJ_QUANTITY: 18.39
+  response: 7E805621139072F
+- expected_values:
+    SHARAN_MEAN_INJ_QUANTITY: 19.43
+  response: '7E8056211390797'
+- expected_values:
+    SHARAN_MEAN_INJ_QUANTITY: 24.28
+  response: 7E805621139097C
+- expected_values:
+    SHARAN_MEAN_INJ_QUANTITY: 35.17
+  response: 7E8056211390DBD

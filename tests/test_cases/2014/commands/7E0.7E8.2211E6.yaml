@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2211E6
+test_cases:
+- expected_values:
+    SHARAN_MQB_DPF_EXH_VOL: 110.9
+  response: 7E8056211E60455
+- expected_values:
+    SHARAN_MQB_DPF_EXH_VOL: 188.3
+  response: 7E8056211E6075B
+- expected_values:
+    SHARAN_MQB_DPF_EXH_VOL: 198.4
+  response: 7E8056211E607C0
+- expected_values:
+    SHARAN_MQB_DPF_EXH_VOL: 203.4
+  response: 7E8056211E607F2
+- expected_values:
+    SHARAN_MQB_DPF_EXH_VOL: 206.7
+  response: 7E8056211E60813
+- expected_values:
+    SHARAN_MQB_DPF_EXH_VOL: 238.9
+  response: 7E8056211E60955
+- expected_values:
+    SHARAN_MQB_DPF_EXH_VOL: 270.8
+  response: 7E8056211E60A94
+- expected_values:
+    SHARAN_MQB_DPF_EXH_VOL: 311.9
+  response: 7E8056211E60C2F
+- expected_values:
+    SHARAN_MQB_DPF_EXH_VOL: 318.7
+  response: 7E8056211E60C73
+- expected_values:
+    SHARAN_MQB_DPF_EXH_VOL: 381
+  response: 7E8056211E60EE2

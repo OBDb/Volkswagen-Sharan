@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221354
+test_cases:
+- expected_values:
+    SHARAN_PQ35_SOOT_IDX: 0
+  response: '7E8056213540000'
+- expected_values:
+    SHARAN_PQ35_SOOT_IDX: 4
+  response: '7E8056213540004'
+- expected_values:
+    SHARAN_PQ35_SOOT_IDX: 5
+  response: '7E8056213540005'
+- expected_values:
+    SHARAN_PQ35_SOOT_IDX: 6
+  response: '7E8056213540006'
+- expected_values:
+    SHARAN_PQ35_SOOT_IDX: 9
+  response: '7E8056213540009'
+- expected_values:
+    SHARAN_PQ35_SOOT_IDX: 41
+  response: '7E8056213540029'
+- expected_values:
+    SHARAN_PQ35_SOOT_IDX: 50
+  response: '7E8056213540032'

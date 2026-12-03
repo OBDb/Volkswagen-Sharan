@@ -1,0 +1,32 @@
+command_id: 746.7B0.22260C|fc=1
+test_cases:
+- expected_values:
+    SHARAN_CLIMATE_FR_L_DEFL_T: 11.322
+  response: 7B00462260C22
+- expected_values:
+    SHARAN_CLIMATE_FR_L_DEFL_T: 11.655
+  response: 7B00462260C23
+- expected_values:
+    SHARAN_CLIMATE_FR_L_DEFL_T: 11.988
+  response: 7B00462260C24
+- expected_values:
+    SHARAN_CLIMATE_FR_L_DEFL_T: 12.321
+  response: 7B00462260C25
+- expected_values:
+    SHARAN_CLIMATE_FR_L_DEFL_T: 12.654
+  response: 7B00462260C26
+- expected_values:
+    SHARAN_CLIMATE_FR_L_DEFL_T: 13.653
+  response: 7B00462260C29
+- expected_values:
+    SHARAN_CLIMATE_FR_L_DEFL_T: 14.319
+  response: 7B00462260C2B
+- expected_values:
+    SHARAN_CLIMATE_FR_L_DEFL_T: 15.318
+  response: 7B00462260C2E
+- expected_values:
+    SHARAN_CLIMATE_FR_L_DEFL_T: 15.651
+  response: 7B00462260C2F
+- expected_values:
+    SHARAN_CLIMATE_FR_L_DEFL_T: 18.648
+  response: 7B00462260C38

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22115A
+test_cases:
+- expected_values:
+    SHARAN_PARTICLE_FLT_FUEL: 56.96
+  response: 7E80562115A1640

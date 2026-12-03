@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221301
+test_cases:
+- expected_values:
+    SHARAN_PQ35_LIM_SMOKE: 226.2
+  response: 7E80562130108D6
+- expected_values:
+    SHARAN_PQ35_LIM_SMOKE: 251.7
+  response: 7E80562130109D5
+- expected_values:
+    SHARAN_PQ35_LIM_SMOKE: 258.8
+  response: 7E8056213010A1C
+- expected_values:
+    SHARAN_PQ35_LIM_SMOKE: 262.4
+  response: 7E8056213010A40
+- expected_values:
+    SHARAN_PQ35_LIM_SMOKE: 274.4
+  response: 7E8056213010AB8
+- expected_values:
+    SHARAN_PQ35_LIM_SMOKE: 275.9
+  response: 7E8056213010AC7
+- expected_values:
+    SHARAN_PQ35_LIM_SMOKE: 285.3
+  response: 7E8056213010B25
+- expected_values:
+    SHARAN_PQ35_LIM_SMOKE: 285.6
+  response: 7E8056213010B28
+- expected_values:
+    SHARAN_PQ35_LIM_SMOKE: 298.5
+  response: 7E8056213010BA9
+- expected_values:
+    SHARAN_PQ35_LIM_SMOKE: 390.1
+  response: 7E8056213010F3D

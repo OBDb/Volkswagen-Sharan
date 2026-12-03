@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2214CF
+test_cases:
+- expected_values:
+    SHARAN_PQ35_MAIN_INJ_DURATION: 0
+  response: 7E8056214CF0000
+- expected_values:
+    SHARAN_PQ35_MAIN_INJ_DURATION: 0.504
+  response: 7E8056214CF04EC
+- expected_values:
+    SHARAN_PQ35_MAIN_INJ_DURATION: 0.5136
+  response: 7E8056214CF0504
+- expected_values:
+    SHARAN_PQ35_MAIN_INJ_DURATION: 0.5188
+  response: 7E8056214CF0511
+- expected_values:
+    SHARAN_PQ35_MAIN_INJ_DURATION: 0.5292
+  response: 7E8056214CF052B
+- expected_values:
+    SHARAN_PQ35_MAIN_INJ_DURATION: 0.5336
+  response: 7E8056214CF0536

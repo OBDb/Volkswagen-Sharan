@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22113D|din=03
+test_cases:
+- expected_values:
+    SHARAN_PQ35_O2_SEN_1_LAMBDA: 20.32
+  response: 7E80562113D07F0
+- expected_values:
+    SHARAN_PQ35_O2_SEN_1_LAMBDA: 22.47
+  response: 7E80562113D08C7
+- expected_values:
+    SHARAN_PQ35_O2_SEN_1_LAMBDA: 22.67
+  response: 7E80562113D08DB
+- expected_values:
+    SHARAN_PQ35_O2_SEN_1_LAMBDA: 25.06
+  response: 7E80562113D09CA
+- expected_values:
+    SHARAN_PQ35_O2_SEN_1_LAMBDA: 25.97
+  response: 7E80562113D0A25
+- expected_values:
+    SHARAN_PQ35_O2_SEN_1_LAMBDA: 45.45
+  response: 7E80562113D11C1
+- expected_values:
+    SHARAN_PQ35_O2_SEN_1_LAMBDA: 67.56
+  response: 7E80562113D1A64
+- expected_values:
+    SHARAN_PQ35_O2_SEN_1_LAMBDA: 327.67
+  response: 7E80562113D7FFF

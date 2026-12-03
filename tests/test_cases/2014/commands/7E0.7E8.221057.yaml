@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221057
+test_cases:
+- expected_values:
+    SHARAN_PQ35_CHG_P: 1.127
+  response: '7E8056210570467'
+- expected_values:
+    SHARAN_PQ35_CHG_P: 1.152
+  response: '7E8056210570480'
+- expected_values:
+    SHARAN_PQ35_CHG_P: 1.225
+  response: 7E80562105704C9
+- expected_values:
+    SHARAN_PQ35_CHG_P: 1.29
+  response: 7E805621057050A
+- expected_values:
+    SHARAN_PQ35_CHG_P: 1.322
+  response: 7E805621057052A
+- expected_values:
+    SHARAN_PQ35_CHG_P: 1.365
+  response: '7E8056210570555'
+- expected_values:
+    SHARAN_PQ35_CHG_P: 1.453
+  response: 7E80562105705AD
+- expected_values:
+    SHARAN_PQ35_CHG_P: 1.461
+  response: 7E80562105705B5
+- expected_values:
+    SHARAN_PQ35_CHG_P: 1.538
+  response: '7E8056210570602'
+- expected_values:
+    SHARAN_PQ35_CHG_P: 2.059
+  response: 7E805621057080B

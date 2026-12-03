@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221104
+test_cases:
+- expected_values:
+    SHARAN_PQ35_INJ_DEV_CYL_4: -0.89
+  response: 7E805621104FFA7
+- expected_values:
+    SHARAN_PQ35_INJ_DEV_CYL_4: -0.7
+  response: 7E805621104FFBA
+- expected_values:
+    SHARAN_PQ35_INJ_DEV_CYL_4: -0.59
+  response: 7E805621104FFC5
+- expected_values:
+    SHARAN_PQ35_INJ_DEV_CYL_4: -0.56
+  response: 7E805621104FFC8
+- expected_values:
+    SHARAN_PQ35_INJ_DEV_CYL_4: -0.55
+  response: 7E805621104FFC9
+- expected_values:
+    SHARAN_PQ35_INJ_DEV_CYL_4: -0.46
+  response: 7E805621104FFD2
+- expected_values:
+    SHARAN_PQ35_INJ_DEV_CYL_4: -0.27
+  response: 7E805621104FFE5
+- expected_values:
+    SHARAN_PQ35_INJ_DEV_CYL_4: -0.26
+  response: 7E805621104FFE6
+- expected_values:
+    SHARAN_PQ35_INJ_DEV_CYL_4: -0.04
+  response: 7E805621104FFFC

@@ -1,0 +1,32 @@
+command_id: 7E0.221044|din=03
+test_cases:
+- expected_values:
+    SHARAN_DPF_SFC_T: 276.6
+  response: '7E8056210441579'
+- expected_values:
+    SHARAN_DPF_SFC_T: 289.8
+  response: 7E80562104415FD
+- expected_values:
+    SHARAN_DPF_SFC_T: 296.1
+  response: 7E805621044163C
+- expected_values:
+    SHARAN_DPF_SFC_T: 298.1
+  response: '7E8056210441650'
+- expected_values:
+    SHARAN_DPF_SFC_T: 298.7
+  response: '7E8056210441656'
+- expected_values:
+    SHARAN_DPF_SFC_T: 300.2
+  response: '7E8056210441665'
+- expected_values:
+    SHARAN_DPF_SFC_T: 308.7
+  response: 7E80562104416BA
+- expected_values:
+    SHARAN_DPF_SFC_T: 311.4
+  response: 7E80562104416D5
+- expected_values:
+    SHARAN_DPF_SFC_T: 332.4
+  response: 7E80562104417A7
+- expected_values:
+    SHARAN_DPF_SFC_T: 333.2
+  response: 7E80562104417AF
